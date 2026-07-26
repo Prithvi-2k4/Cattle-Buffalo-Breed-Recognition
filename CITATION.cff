@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or its findings, please cite the following."
+title: "Image-Based Breed Recognition for Indian Cattle and Buffalo Using Deep Learning and Edge-Optimized Mobile Inference"
+authors:
+  - family-names: "Krishnan M"
+    given-names: "Prithvi"
+    affiliation: "Presidency University, Bengaluru"
+date-released: 2026-04-24
+license: MIT
+repository-code: "https://github.com/Prithvi-2k4/Cattle-Buffalo-Breed-Recognition"
+keywords:
+  - bovine breed classification
+  - transfer learning
+  - EfficientNet-V2
+  - edge inference
+  - TensorFlow Lite
+  - Android
+abstract: >
+  A deep learning system that recognizes 74 indigenous Indian cattle and buffalo
+  breeds from photographs and runs entirely on an Android device offline. An
+  EfficientNet-V2-M backbone (ImageNet-21k) is trained in two phases with
+  confusion-guided breed merging (74 to 63 effective classes), reaching 85.15%
+  top-1 and 97.16% top-5 accuracy on a held-out test set. The model is exported
+  through ONNX to TensorFlow Lite for on-device inference with dual-mode input,
+  confidence thresholding, temporal smoothing, and a bundled breed-facts layer.

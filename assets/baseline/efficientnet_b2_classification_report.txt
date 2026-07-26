@@ -1,0 +1,80 @@
+                   precision    recall  f1-score   support
+
+         alambadi       0.76      0.91      0.83        32
+       amritmahal       0.81      0.81      0.81        31
+         ayrshire       0.94      0.73      0.82       109
+          bachaur       0.50      1.00      0.67         2
+            badri       1.00      1.00      1.00         2
+            banni       0.43      0.33      0.38        18
+           bargur       0.92      0.97      0.94        34
+           belahi       1.00      1.00      1.00         3
+        bhadawari       0.71      0.67      0.69        30
+      binjharpuri       1.00      1.00      1.00         2
+      brown_swiss       0.86      0.77      0.81        71
+    chhattisgarhi       0.67      1.00      0.80         2
+          chilika       1.00      1.00      1.00         2
+            dagri       1.00      1.00      1.00         2
+            dangi       0.75      0.80      0.77        15
+            deoni       0.83      0.88      0.86        34
+        gangatiri       1.00      1.00      1.00         3
+           gaolao       1.00      1.00      1.00         3
+        ghumusari       1.00      1.00      1.00         2
+              gir       0.90      0.81      0.85       116
+            gojri       1.00      1.00      1.00         3
+         guernsey       0.56      0.78      0.65        37
+         hallikar       0.79      0.74      0.76        46
+          hariana       0.43      0.29      0.34        21
+ himachali_pahari       1.00      1.00      1.00         1
+holstein-friesian       0.88      0.84      0.86        85
+      jaffarabadi       0.62      0.76      0.68        17
+           jersey       0.56      0.71      0.63        31
+        kalahandi       1.00      1.00      1.00         2
+         kangayam       0.40      0.38      0.39        16
+          kankrej       0.56      0.69      0.62        29
+         kenkatha       0.57      0.73      0.64        11
+          khariar       1.00      1.00      1.00         2
+        kherigarh       0.67      0.57      0.62         7
+          khillar       0.57      0.65      0.60        20
+    konkan_kapila       1.00      1.00      1.00         2
+           kosali       1.00      1.00      1.00         2
+   krishna_valley       0.61      0.48      0.54        23
+          ladakhi       1.00      1.00      1.00         2
+          lakhimi       1.00      1.00      1.00         2
+         limousin       0.00      0.00      0.00         1
+     luit_(swamp)       1.00      1.00      1.00         2
+     malnad_gidda       0.59      0.72      0.65        18
+            malvi       0.67      1.00      0.80         2
+       marathwadi       1.00      1.00      1.00         2
+          mehsana       0.42      0.31      0.36        16
+           mewati       0.75      1.00      0.86         3
+             motu       1.00      1.00      1.00         2
+           murrah       0.51      0.64      0.57        28
+           nagori       0.44      0.27      0.33        15
+          nagpuri       0.44      0.40      0.42        30
+             nari       1.00      1.00      1.00         3
+        nili_ravi       0.62      0.53      0.57        15
+           nimari       0.60      0.80      0.69        15
+           ongole       0.62      0.58      0.60        31
+      pandharpuri       1.00      1.00      1.00         2
+      poda_thurpu       0.67      1.00      0.80         2
+           ponwar       1.00      1.00      1.00         2
+        pulikulam       0.58      0.52      0.55        21
+         punganur       1.00      1.00      1.00         2
+           purnea       1.00      1.00      1.00         2
+            rathi       0.73      0.67      0.70        24
+         red_dane       0.43      0.46      0.44        26
+     red_kandhari       0.67      1.00      0.80         2
+       red_sindhi       0.33      0.42      0.37        26
+          sahiwal       0.72      0.77      0.74        69
+    shweta_kapila       1.00      1.00      1.00         1
+             siri       1.00      1.00      1.00         2
+            surti       0.44      0.58      0.50        12
+       tharparkar       0.68      0.60      0.64        35
+           thutho       1.00      1.00      1.00         2
+             toda       0.65      0.81      0.72        21
+       umblachery       0.82      0.69      0.75        13
+           vechur       0.48      0.48      0.48        23
+
+         accuracy                           0.71      1342
+        macro avg       0.76      0.79      0.77      1342
+     weighted avg       0.72      0.71      0.71      1342

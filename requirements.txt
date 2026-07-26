@@ -1,0 +1,24 @@
+# Core training / model
+torch>=2.0
+torchvision>=0.15
+timm>=0.9
+
+# Data + evaluation
+numpy==1.26.4
+pandas
+scikit-learn
+Pillow
+matplotlib
+seaborn
+
+# Export pipeline: PyTorch -> ONNX -> TFLite
+onnx
+onnx2tf            # pulls in tensorflow, onnxruntime, onnx-graphsurgeon, sng4onnx, etc.
+
+# Interactive testing (optional)
+gradio
+
+# Notes:
+# - onnx2tf has several transitive dependencies; if a fresh install fails, follow
+#   the version matrix in the onnx2tf README (github.com/PINTO0309/onnx2tf).
+# - CUDA build of torch should match your GPU driver; the Kaggle T4 used cu12x.

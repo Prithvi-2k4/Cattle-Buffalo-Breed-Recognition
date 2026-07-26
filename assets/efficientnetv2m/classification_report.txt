@@ -1,0 +1,75 @@
+                   precision    recall  f1-score   support
+
+         alambadi       0.84      1.00      0.91        32
+       amritmahal       0.90      0.90      0.90        31
+         ayrshire       0.96      0.94      0.95       109
+          bachaur       0.67      1.00      0.80         2
+            badri       1.00      1.00      1.00         2
+            banni       0.69      0.61      0.65        18
+           bargur       1.00      0.91      0.95        34
+           belahi       1.00      1.00      1.00         3
+        bhadawari       0.93      0.83      0.88        30
+      binjharpuri       1.00      1.00      1.00         2
+      brown_swiss       0.98      0.87      0.93        71
+  channel_islands       0.67      0.87      0.76        68
+    chhattisgarhi       1.00      1.00      1.00         2
+          chilika       1.00      1.00      1.00         2
+            dagri       1.00      1.00      1.00         2
+            dangi       0.92      0.73      0.81        15
+            deoni       0.97      0.94      0.96        34
+        gangatiri       1.00      1.00      1.00         3
+           gaolao       1.00      1.00      1.00         3
+        ghumusari       1.00      1.00      1.00         2
+              gir       0.88      0.91      0.89       116
+            gojri       1.00      1.00      1.00         3
+         hallikar       0.94      0.96      0.95        46
+ himachali_pahari       1.00      1.00      1.00         1
+holstein-friesian       0.87      0.88      0.88        85
+      jaffarabadi       1.00      0.71      0.83        17
+        kalahandi       1.00      1.00      1.00         2
+         kangayam       0.62      0.50      0.55        16
+          kankrej       0.76      0.66      0.70        29
+         kenkatha       0.80      0.36      0.50        11
+          khariar       1.00      1.00      1.00         2
+        kherigarh       0.67      0.57      0.62         7
+          khillar       0.88      0.70      0.78        20
+    konkan_kapila       1.00      1.00      1.00         2
+           kosali       1.00      1.00      1.00         2
+   krishna_valley       0.75      0.52      0.62        23
+          ladakhi       1.00      1.00      1.00         2
+          lakhimi       1.00      1.00      1.00         2
+         limousin       0.00      0.00      0.00         1
+     luit_(swamp)       1.00      1.00      1.00         2
+     malnad_gidda       0.83      0.83      0.83        18
+            malvi       1.00      1.00      1.00         2
+       marathwadi       1.00      1.00      1.00         2
+          mehsana       0.50      0.31      0.38        16
+           mewati       1.00      1.00      1.00         3
+             motu       1.00      1.00      1.00         2
+           murrah       0.76      0.79      0.77        43
+           nagori       0.46      0.40      0.43        15
+          nagpuri       0.27      0.47      0.35        30
+             nari       1.00      1.00      1.00         3
+           nimari       0.71      0.80      0.75        15
+           ongole       0.71      0.65      0.68        31
+      pandharpuri       1.00      1.00      1.00         2
+      poda_thurpu       1.00      1.00      1.00         2
+           ponwar       1.00      1.00      1.00         2
+        pulikulam       0.65      0.62      0.63        21
+         punganur       1.00      1.00      1.00         2
+           purnea       1.00      1.00      1.00         2
+            rathi       0.95      0.79      0.86        24
+         red_dane       0.54      0.27      0.36        26
+     red_kandhari       0.67      1.00      0.80         2
+    sahiwal_group       0.71      0.85      0.77       150
+    shweta_kapila       1.00      1.00      1.00         1
+             siri       1.00      1.00      1.00         2
+            surti       0.60      0.50      0.55        12
+           thutho       1.00      1.00      1.00         2
+             toda       0.78      0.86      0.82        21
+       umblachery       0.80      0.62      0.70        13
+           vechur       0.71      0.65      0.68        23
+
+         accuracy                           0.81      1341
+        macro avg       0.86      0.84      0.84      1341
+     weighted avg       0.81      0.81      0.80      1341
